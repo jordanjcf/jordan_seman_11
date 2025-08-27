@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo JS</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.16/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+    <div class="container mx-auto p-6 max-w-6xl">
+        <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+            <h3 class="text-xl font-bold mb-4" id="form-title">Agregar Nueva Carta</h3>
+
+            <form id="card-form">
+                <div class="mb-4">
+                    <label for="card-title" class="block text-gray-700">Título</label>
+                    <input type="text" id="card-title" class="w-full p-2 border border-gray-300 rounded" placeholder="Título de la carta" required>
+                </div>
+                <div class="mb-4">
+                    <label for="card-description" class="block text-gray-700">Descripción</label>
+                    <textarea id="card-description" class="w-full p-2 border border-gray-300 rounded" placeholder="Descripción de la carta" required></textarea>
+                </div>
+                <div class="mb-4">
+                    <label for="card-img" class="block text-gray-700">Subir Imagen</label>
+                    <input type="file" id="card-img" class="w-full p-2 border border-gray-300 rounded" required>
+                    <div id="image-preview" class="mt-4 hidden flex justify-center items-center">
+                        <img id="preview-img" class="w-48 h-48 object-cover rounded-lg" alt="Vista previa de la imagen">
+                    </div>
+                    </div>
+                </div>
+                <div class="flex justify-center space-x-4">
+                    <button type="submit" class="py-1 px-4 bg-blue-500 text-white rounded-lg" id="submit-btn">Agregar Carta</button>
+                    <button class="py-1 px-4 bg-red-500 text-white rounded-lg" id="clear-btn">Eliminar Todas las Cartas</button>
+                </div>
+            </form>
+
+            <div id="cards-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6">
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
